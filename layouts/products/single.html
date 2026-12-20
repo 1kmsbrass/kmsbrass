@@ -1,0 +1,48 @@
+{{ define "head" }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Product" "name" .Title "sku" .Params.code "material" (title .Params.metal) "brand" (dict "@type" "Brand" "name" site.Title) | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "main" }}
+<div class="wrap">
+{{ partial "breadcrumb.html" . }}
+<div class="cols">
+<div class="photo">{{ with .Resources.GetMatch "photo*" }}<img src="{{ .RelPermalink }}" alt="{{ $.Title }}" width="1200" height="1200">{{ else }}<div class="ph big"><span class="noimg" aria-hidden="true">{{ substr .Title 0 1 }}</span></div>{{ end }}</div>
+<div id="enquiry" data-title="{{ .Title }}" data-code="{{ .Params.code }}">
+<h1>{{ .Title }}</h1>
+<p class="sub">Code {{ .Params.code }} · {{ title .Params.metal }}{{ with .Params.sister }}{{ with site.GetPage . }} · <a href="{{ .RelPermalink }}" style="color:var(--m)">Also in {{ .Params.metal }}</a>{{ end }}{{ end }}</p>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+<table><thead><tr><th>Size</th><th>Actual weight</th><th>Price</th><th class="r">Qty</th></tr></thead>
+<tbody id="sizes">
+{{ range .Params.sizes }}<tr data-size="{{ .size }}"><td>{{ .size }}</td><td>{{ .weight }}</td><td>{{ with .price }}₹{{ . }}{{ else }}Ask today&#8217;s price{{ end }}</td><td class="r"><input type="number" min="0" inputmode="numeric" placeholder="Qty" aria-label="Quantity, {{ .size }}"></td></tr>{{ end }}
+</tbody></table>
+<p id="msg" aria-live="polite"></p>
+<button id="enq" class="btn" type="button">Get today&#8217;s price on WhatsApp</button>
+<a class="btn wa" href="https://wa.me/{{ site.Params.whatsapp }}?text={{ printf "Enquiry: %s (%s)" .Title .Params.code | urlquery }}">Just a question? Ask us</a>
+<p class="ws">We mainly sell wholesale (minimum {{ site.Params.minorder | default "[MINIMUM ORDER]" }}). Need fewer? <a href="https://wa.me/{{ site.Params.whatsapp }}?text={{ "Hello, I could not find this anywhere. Can you help?" | urlquery }}">Message us</a>. If we can help, we will.</p>
+</div>
+</div>
+
+{{ with .Params.video }}<h2>See the real piece</h2><iframe class="vid" loading="lazy" src="https://www.youtube-nocookie.com/embed/{{ . }}" title="Product video" allowfullscreen></iframe>{{ end }}
+{{ with .Params.made }}{{ with site.GetPage (printf "/made/%s" .) }}<p><a class="btn ghost" href="{{ .RelPermalink }}">See how it is made</a></p>{{ end }}{{ end }}
+
+{{ with .Params.slabs }}<h2>Buy more, pay less</h2>
+<table class="narrow"><thead><tr><th>Quantity</th><th>Price per piece</th></tr></thead><tbody>
+{{ range . }}<tr><td>{{ .min }}+ pieces</td><td>{{ .note }}</td></tr>{{ end }}
+</tbody></table>{{ end }}
+
+{{ with .Params.uses }}<h2>Where it is used</h2><p>{{ delimit . ", " | title }}{{ with $.Params.rituals }}. Suits: {{ delimit . ", " }}.{{ end }}</p>{{ end }}
+
+{{ $temples := where (where site.RegularPages "Section" "temples") "Params.codes" "intersect" (slice .Params.code) }}
+{{ with $temples }}<h2>Supplied to {{ len . }} temple{{ if gt (len .) 1 }}s{{ end }}</h2>
+<ul class="links">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
+
+<h2>When will it reach you?</h2>
+<label class="fld">Your state<select id="state"><option value="">Select</option>{{ range site.Data.delivery }}<option value="{{ .days }}">{{ .state }}</option>{{ end }}</select></label>
+<p id="eta" aria-live="polite"></p>
+
+{{ with .Params.faqs }}<h2>Questions buyers ask us</h2>{{ range . }}<details class="faq"><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}{{ end }}
+
+{{ $others := where .CurrentSection.RegularPages "Permalink" "ne" .Permalink }}
+{{ with first 6 $others }}<h2>More like this</h2>
+<ul class="grid">{{ range . }}<li>{{ partial "card.html" (dict "page" . "label" (printf "%s · %s" .Params.code .Title)) }}</li>{{ end }}</ul>{{ end }}
+</div>
+{{ end }}

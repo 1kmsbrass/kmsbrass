@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="wrap narrowpage">
+{{ partial "breadcrumb.html" . }}
+<h1>{{ .Title }}{{ with .Params.town }}, {{ . }}{{ end }}</h1>
+{{ with .Params.date_text }}<p class="sub">Kumbabishekam, {{ . }}</p>{{ end }}
+{{ .Content }}
+{{ with .Params.items }}<h2>What we supplied</h2>
+<table><thead><tr><th>Item</th><th class="r">Qty</th></tr></thead><tbody>
+{{ range . }}{{ $code := .code }}<tr><td>{{ $m := first 1 (where site.RegularPages "Params.code" $code) }}{{ if $m }}{{ range $m }}<a href="{{ .RelPermalink }}" style="color:var(--m)">{{ $code }} {{ .Title }}</a>{{ end }}{{ else }}{{ $code }} {{ .item }}{{ end }}{{ with .size }}, {{ . }}{{ end }}</td><td class="r">{{ .qty }}</td></tr>{{ end }}
+</tbody></table>{{ end }}
+{{ $imgs := .Resources.ByType "image" }}
+{{ with $imgs }}<h2>Photos</h2><div class="phs">{{ range . }}<div class="ph"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}" loading="lazy"></div>{{ end }}</div><p class="sub">Shown with the temple committee&#8217;s permission.</p>{{ end }}
+{{ $others := where .CurrentSection.RegularPages "Permalink" "ne" .Permalink }}
+{{ with $others }}<h2>More temples in {{ $.CurrentSection.Title }}</h2><ul class="links">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,8 @@
+# Delivery estimate shown on product pages. Edit freely.
+- {state: "Tamil Nadu", days: "[X-Y]"}
+- {state: "Kerala", days: "[X-Y]"}
+- {state: "Karnataka", days: "[X-Y]"}
+- {state: "Andhra Pradesh", days: "[X-Y]"}
+- {state: "Telangana", days: "[X-Y]"}
+- {state: "Maharashtra", days: "[X-Y]"}
+- {state: "Other states", days: "[X-Y]"}

@@ -1,0 +1,35 @@
+{{ define "main" }}
+<div class="wrap narrowpage">
+<h1>{{ .Title }}</h1>
+<p class="sub">Choose what you need and how many. We will reply on WhatsApp with price and delivery.</p>
+<label class="fld">Find an item<input id="qs" type="search" placeholder="Type a name or code, e.g. BK-014" autocomplete="off"></label>
+<ul id="qres" class="links" hidden></ul>
+<div class="all"><details><summary>Or browse all items</summary>
+<ul>
+{{ range (site.GetPage "/products").Sections.ByWeight }}
+<li><details><summary>{{ .Title }}</summary><ul>
+{{ range .Sections.ByWeight }}
+<li><details><summary>{{ .Title }}</summary><ul>
+{{ range .RegularPages }}{{ $p := . }}
+<li><details><summary>{{ $p.Params.code }} · {{ $p.Title }}</summary><ul>
+{{ range $p.Params.sizes }}<li><button type="button" class="pick" data-i="{{ $p.Params.code }} · {{ $p.Title }} · {{ .size }}">{{ .size }}</button></li>{{ end }}
+</ul></details></li>
+{{ end }}
+</ul></details></li>
+{{ end }}
+</ul></details></li>
+{{ end }}
+</ul></details></div>
+<h2>Your order</h2>
+<div class="qhd"><span>Item</span><span class="c">Qty</span></div>
+<div id="rows"></div>
+<button id="add" class="btn ghost" type="button">+ Add row</button>
+<p id="qmsg" aria-live="polite"></p>
+<button id="send" class="btn wa full" type="button">Send my enquiry on WhatsApp</button>
+<template id="rowtpl"><div class="qrow"><select><option value="">Select item</option>
+{{ range (site.GetPage "/products").Sections.ByWeight }}<optgroup label="{{ .Title }}">
+{{ range .RegularPagesRecursive }}{{ $p := . }}{{ range $p.Params.sizes }}<option>{{ $p.Params.code }} · {{ $p.Title }} · {{ .size }}</option>{{ end }}{{ end }}
+</optgroup>{{ end }}
+</select><input type="number" min="1" inputmode="numeric" placeholder="Qty"></div></template>
+</div>
+{{ end }}

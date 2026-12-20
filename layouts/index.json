@@ -1,0 +1,1 @@
+[{{ $first := true }}{{ range where site.RegularPages "Section" "in" (slice "products" "guides" "glossary" "made") }}{{ if not .Params.planned }}{{ if not $first }},{{ end }}{{ $first = false }}{{ dict "title" .Title "ta" (.Params.title_ta | default "") "code" (.Params.code | default "") "url" .RelPermalink | jsonify }}{{ end }}{{ end }}]

@@ -1,0 +1,4 @@
+<nav class="crumbs" aria-label="Breadcrumb">
+{{ range .Ancestors.Reverse }}<a href="{{ partial "href.html" . }}">{{ if .IsHome }}Home{{ else }}{{ .LinkTitle }}{{ end }}</a> › {{ end }}
+<span aria-current="page">{{ .LinkTitle }}</span>
+</nav>

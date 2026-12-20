@@ -1,0 +1,21 @@
+{{/* context: dict "page" <section> "depth" 0 "max" 3 */}}
+{{ $d := .depth }}{{ $max := .max }}{{ $show := partial "show-planned.html" . }}
+{{ with .page.Pages.ByWeight }}
+<ul>
+{{ range . }}
+{{ if .IsSection }}
+{{ if gt (partial "count.html" .) 0 }}
+{{ if lt $d $max }}
+<li><details><summary>{{ partial "label.html" . }}</summary>{{ partial "tree-node.html" (dict "page" . "depth" (add $d 1) "max" $max) }}</details></li>
+{{ else }}
+<li><a href="{{ partial "href.html" . }}">{{ partial "label.html" . }}</a></li>
+{{ end }}
+{{ end }}
+{{ else }}
+{{ if or $show (not .Params.planned) }}
+<li{{ if .Params.planned }} class="soon"{{ end }}><a href="{{ partial "href.html" . }}">{{ partial "label.html" . }}</a></li>
+{{ end }}
+{{ end }}
+{{ end }}
+</ul>
+{{ end }}

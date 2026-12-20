@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="wrap narrowpage">
+{{ partial "breadcrumb.html" . }}
+<h1>{{ .Title }}</h1>
+<p class="sub">You are welcome to do any of the three.</p>
+<p><a class="btn" href="tel:{{ site.Params.phone }}">Call {{ site.Params.phone }}</a><a class="btn wa" href="https://wa.me/{{ site.Params.whatsapp }}">WhatsApp us</a></p>
+<h2>Where we are</h2><p>{{ site.Params.address }}</p>
+<h2>When we are open</h2><p>{{ site.Params.hours }}</p>
+<h2>Business details</h2><p>{{ site.Title }} · GSTIN {{ site.Params.gst }}</p>
+{{ .Content }}
+</div>
+{{ end }}

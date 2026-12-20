@@ -1,63 +1,24 @@
 baseURL = "https://kmsbrass.in/"
-title = "Kumbakonam Metal Stores"
-defaultContentLanguage = "en"
-defaultContentLanguageInSubdir = false
+languageCode = "en"
+title = "KMS Brass"
 enableRobotsTXT = true
-enableGitInfo = false
-summaryLength = 35
-timeZone = "Asia/Kolkata"
-
-[taxonomies]
-  audience = "audiences"
-  occasions = "occasions"
-  category = "categories"
-  temple = "temples"
-  pooja = "poojas"
+disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-  description = "Wholesale brass, copper, pooja and temple articles from Kumbakonam Metal Stores. Contact us for specifications, minimum quantities and an exact quote."
-  imageBaseURL = "https://images.kmsbrass.in"
-  showPrices = false
-  phone = "9894055337"
-  whatsapp = "9894055337"
-  address = "9 VOC Street, Anupperpalayam, Tiruppur - 641652, Tamil Nadu, India"
-  streetAddress = "9 VOC Street, Anupperpalayam"
-  addressLocality = "Tiruppur"
-  addressRegion = "Tamil Nadu"
-  postalCode = "641652"
-  addressCountry = "IN"
-  gstNo = "33FQDPM8615P1Z9"
-  defaultImageAlt = "Brassware from Kumbakonam Metal Stores"
+  tagline = "Wholesale brass pooja items and cookware, delivered across India"
+  whatsapp = "919894055337"
+  phone = "+919894055337"
+  gst = "33FQDPM8615P1Z9"
+  address = "9 VOC Street, Anupperpalayam, Tiruppur 641652, Tamil Nadu, India"
+  minorder = "[MINIMUM ORDER]"
+  hours = "[DAYS AND HOURS]"
+  showPlanned = true
 
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = false
-  [markup.tableOfContents]
-    startLevel = 2
-    endLevel = 3
+[outputs]
+  home = ["HTML", "JSON"]
 
-[sitemap]
-  changefreq = "monthly"
-  priority = 0.5
-  filename = "sitemap.xml"
+[privacy.youtube]
+  privacyEnhanced = true
 
-[languages]
-  [languages.en]
-    languageCode = "en-IN"
-    languageName = "English"
-    contentDir = "content/en"
-    weight = 1
-    title = "Kumbakonam Metal Stores"
-  [languages.ta]
-    languageCode = "ta-IN"
-    languageName = "தமிழ்"
-    contentDir = "content/ta"
-    weight = 2
-    title = "கும்பகோணம் மெட்டல் ஸ்டோர்ஸ்"
-  [languages.hi]
-    languageCode = "hi-IN"
-    languageName = "हिन्दी"
-    contentDir = "content/hi"
-    weight = 3
-    title = "कुंभकोणम मेटल स्टोर्स"
+[markup.goldmark.renderer]
+  unsafe = true

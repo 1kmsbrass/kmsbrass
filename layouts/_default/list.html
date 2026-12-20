@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="wrap narrowpage">
+{{ partial "breadcrumb.html" . }}
+<h1>{{ partial "label.html" . }}</h1>
+{{ with .Params.intro }}<p class="sub">{{ . }}</p>{{ end }}
+{{ .Content }}
+{{ if .Params.hub }}
+{{ range $i, $s := .Sections.ByWeight }}{{ if gt (partial "count.html" $s) 0 }}
+<section class="aud{{ if eq $i 0 }} first{{ end }}"><h2>{{ partial "label.html" $s }}</h2><div class="all" style="border-top:0">{{ partial "tree-node.html" (dict "page" $s "depth" 0 "max" 3) }}</div></section>
+{{ end }}{{ end }}
+{{ else }}
+<div class="all" style="border-top:0">{{ partial "tree-node.html" (dict "page" . "depth" 0 "max" 3) }}</div>
+{{ end }}
+</div>
+{{ end }}

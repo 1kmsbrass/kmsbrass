@@ -1,68 +1,22 @@
 {{ define "main" }}
-<section class="home-hero page-shell" aria-labelledby="home-title">
-  <p class="eyebrow">{{ if eq .Site.Language.Lang "ta" }}திருப்பூர் · மொத்த விற்பனை{{ else }}TIRUPPUR, TAMIL NADU · WHOLESALE{{ end }}</p>
-  <h1 id="home-title">{{ .Title }}</h1>
-  <p class="home-summary">{{ .Description }}</p>
-</section>
-
-<section class="home-search page-shell" aria-labelledby="home-search-title">
-  <div class="home-search-heading">
-    <h2 id="home-search-title">{{ if eq .Site.Language.Lang "ta" }}பொருள், கோயில் அல்லது வழிகாட்டியைத் தேடுங்கள்{{ else }}Search products, temples and guides{{ end }}</h2>
-  </div>
-  <label class="visually-hidden" for="home-search-input">{{ if eq .Site.Language.Lang "ta" }}தேடல் சொற்கள்{{ else }}Search terms{{ end }}</label>
-  <input id="home-search-input" aria-controls="home-search-results" class="search-input home-search-input" type="search" autocomplete="off" data-pagefind-search-input placeholder="{{ if eq .Site.Language.Lang "ta" }}எ.கா. குத்துவிளக்கு, கும்பாபிஷேகம்{{ else }}Try Kuthu Vilakku, kudam or Kumbabishegam{{ end }}">
-  <p class="search-hint">{{ if eq .Site.Language.Lang "ta" }}ஆங்கிலம் அல்லது தமிழில் தேடலாம். JavaScript இல்லாவிட்டாலும் கீழே உள்ள பட்டியலைப் பயன்படுத்தலாம்.{{ else }}Search in English or Tamil. If JavaScript is disabled, use the links and product index below.{{ end }}</p>
-  <div id="home-search-results" class="search-results home-search-results" aria-live="polite" aria-busy="false"></div>
-</section>
-
-<section class="home-section home-audiences" id="buying-for" aria-labelledby="buying-for-title">
-  <div class="section-heading page-shell">
-    <h2 id="buying-for-title">{{ if eq .Site.Language.Lang "ta" }}நீங்கள் எதற்காக வாங்குகிறீர்கள்?{{ else }}What are you buying for?{{ end }}</h2>
-  </div>
-  <ul class="audience-link-list page-shell">
-    <li><a href="{{ "audiences/retailers/" | relLangURL }}"><span class="audience-link-title">{{ if eq .Site.Language.Lang "ta" }}சில்லறை விற்பனையாளர்கள் மற்றும் டீலர்கள்{{ else }}Retailers & dealers{{ end }}</span><span class="audience-link-detail">{{ if eq .Site.Language.Lang "ta" }}கடைகள் மற்றும் மறுவிற்பனைக்கான மொத்த கொள்முதல்{{ else }}Wholesale for shops and resellers{{ end }}</span><span class="audience-link-arrow" aria-hidden="true">→</span></a></li>
-    <li><a href="{{ "audiences/temples/" | relLangURL }}"><span class="audience-link-title">{{ if eq .Site.Language.Lang "ta" }}கோயில்கள் மற்றும் சமய நிறுவனங்கள்{{ else }}Temples & religious institutions{{ end }}</span><span class="audience-link-detail">{{ if eq .Site.Language.Lang "ta" }}பூஜை மற்றும் கோயில் தேவைகள்{{ else }}Pooja and temple requirements{{ end }}</span><span class="audience-link-arrow" aria-hidden="true">→</span></a></li>
-    <li><a href="{{ "audiences/events/" | relLangURL }}"><span class="audience-link-title">{{ if eq .Site.Language.Lang "ta" }}கும்பாபிஷேகம் மற்றும் நிகழ்வுகள்{{ else }}Kumbabishegam & event committees{{ end }}</span><span class="audience-link-detail">{{ if eq .Site.Language.Lang "ta" }}நிகழ்வு பட்டியல் மற்றும் மொத்த எண்ணிக்கை{{ else }}Event lists and bulk quantities{{ end }}</span><span class="audience-link-arrow" aria-hidden="true">→</span></a></li>
-    <li><a href="{{ "audiences/bulk-gifting/" | relLangURL }}"><span class="audience-link-title">{{ if eq .Site.Language.Lang "ta" }}மொத்தப் பரிசுகள் மற்றும் நிறுவனங்கள்{{ else }}Bulk gifting & organisations{{ end }}</span><span class="audience-link-detail">{{ if eq .Site.Language.Lang "ta" }}திருமணம், திரும்பளிப்பு மற்றும் நிறுவனப் பரிசுகள்{{ else }}Wedding, return and institutional gifts{{ end }}</span><span class="audience-link-arrow" aria-hidden="true">→</span></a></li>
-  </ul>
-</section>
-
-<section class="home-section product-families" id="product-index" aria-labelledby="product-index-title">
-  <div class="section-heading page-shell">
-    <h2 id="product-index-title">{{ if eq .Site.Language.Lang "ta" }}பொருள் வகைகள் · Product index{{ else }}Product index · பொருள் வகைகள்{{ end }}</h2>
-    <p>{{ if eq .Site.Language.Lang "ta" }}எடை, அளவு, குறைந்தபட்ச ஆர்டர் மற்றும் கிடைப்பதை விசாரணையில் உறுதிப்படுத்தவும்.{{ else }}Confirm sizes, weight ranges, MOQ and availability for each variant.{{ end }}</p>
-  </div>
-  <ul class="family-list page-shell">
-    {{ $poojaMessage := "Hello Kumbakonam Metal Stores. Please share wholesale options for brass pooja and daily-worship articles. Quantity: ; City: ; Date needed: " }}
-    <li><a class="family-row" href="{{ partial "whatsapp-url.html" (dict "ctx" . "message" $poojaMessage) }}" target="_blank" rel="noopener noreferrer"><span class="family-index">01</span><span class="family-row-copy"><strong>{{ if eq .Site.Language.Lang "ta" }}பூஜைப் பொருட்கள் · Pooja articles{{ else }}Pooja articles · பூஜைப் பொருட்கள்{{ end }}</strong><span>{{ if eq .Site.Language.Lang "ta" }}தினசரி மற்றும் வீட்டு வழிபாடு{{ else }}Daily and home worship{{ end }}</span></span><span class="family-arrow" aria-hidden="true">→</span></a></li>
-    {{ $lampMessage := "Hello Kumbakonam Metal Stores. Please share wholesale options for brass lamps and bells. Item/variant: ; Quantity: ; City: ; Date needed: " }}
-    <li><a class="family-row" href="{{ partial "whatsapp-url.html" (dict "ctx" . "message" $lampMessage) }}" target="_blank" rel="noopener noreferrer"><span class="family-index">02</span><span class="family-row-copy"><strong>{{ if eq .Site.Language.Lang "ta" }}விளக்குகள் மற்றும் மணிகள் · Lamps & bells{{ else }}Lamps & bells · விளக்குகள் மற்றும் மணிகள்{{ end }}</strong><span>{{ if eq .Site.Language.Lang "ta" }}குத்துவிளக்கு, காமாட்சி விளக்கு மற்றும் மணி வகைகள்{{ else }}Kuthu Vilakku, Kamakshi Vilakku and bell types{{ end }}</span></span><span class="family-arrow" aria-hidden="true">→</span></a></li>
-    {{ $templeMessage := "Hello Kumbakonam Metal Stores. Please advise on brass articles for a temple or Kumbabishegam requirement. Temple/location: ; Event date: ; Items: ; Quantity: " }}
-    <li><a class="family-row" href="{{ partial "whatsapp-url.html" (dict "ctx" . "message" $templeMessage) }}" target="_blank" rel="noopener noreferrer"><span class="family-index">03</span><span class="family-row-copy"><strong>{{ if eq .Site.Language.Lang "ta" }}கோயில் மற்றும் கும்பாபிஷேகப் பொருட்கள் · Temple articles{{ else }}Temple & Kumbabishegam articles · கோயில் பொருட்கள்{{ end }}</strong><span>{{ if eq .Site.Language.Lang "ta" }}கோயில் தேவைகள் மற்றும் சடங்கு விசாரணைகள்{{ else }}Temple requirements and ritual enquiries{{ end }}</span></span><span class="family-arrow" aria-hidden="true">→</span></a></li>
-    {{ $vesselMessage := "Hello Kumbakonam Metal Stores. Please share wholesale options for brass vessels, cookware and gifting articles. Item/variant: ; Quantity: ; City: ; Date needed: " }}
-    <li><a class="family-row" href="{{ partial "whatsapp-url.html" (dict "ctx" . "message" $vesselMessage) }}" target="_blank" rel="noopener noreferrer"><span class="family-index">04</span><span class="family-row-copy"><strong>{{ if eq .Site.Language.Lang "ta" }}பாத்திரங்கள் மற்றும் பரிசுகள் · Vessels & gifts{{ else }}Vessels & gifting · பாத்திரங்கள் மற்றும் பரிசுகள்{{ end }}</strong><span>{{ if eq .Site.Language.Lang "ta" }}சமையல் பாத்திரங்கள் மற்றும் மொத்தப் பரிசுகள்{{ else }}Cookware and bulk gifting{{ end }}</span></span><span class="family-arrow" aria-hidden="true">→</span></a></li>
-  </ul>
-  <p class="catalogue-note page-shell">{{ if eq .Site.Language.Lang "ta" }}வகை விசாரணைகள் தற்போது WhatsApp வழியாக நடைபெறும். அளவு/எடை/ MOQ விவரங்கள் தயாரானபோது தனிப்பட்ட பொருள் அட்டவணைகள் சேர்க்கப்படும்.{{ else }}These category links start a WhatsApp enquiry for now. Individual sortable product tables will replace them as verified variant, weight and MOQ data is added.{{ end }}</p>
-</section>
-
-<section class="home-method" id="how-ordering-works" aria-labelledby="how-ordering-title">
-  <div class="method-inner page-shell">
-    <div class="method-heading"><p class="eyebrow">{{ if eq .Site.Language.Lang "ta" }}ஆர்டர் நடைமுறை{{ else }}HOW ORDERING WORKS{{ end }}</p>
-      <h2 id="how-ordering-title">{{ if eq .Site.Language.Lang "ta" }}விவரங்கள் உறுதி. பிறகு ஆர்டர்.{{ else }}Confirm the details, then order.{{ end }}</h2></div>
-    <ol class="method-steps">
-      <li><span>01</span><h3>{{ if eq .Site.Language.Lang "ta" }}தேவையை அனுப்புங்கள்{{ else }}Send the requirement{{ end }}</h3><p>{{ if eq .Site.Language.Lang "ta" }}பொருள், வகை, எண்ணிக்கை, ஊர் மற்றும் தேதியை அனுப்பவும்.{{ else }}Send item, variant, quantity, city and required date.{{ end }}</p></li>
-      <li><span>02</span><h3>{{ if eq .Site.Language.Lang "ta" }}எழுத்தில் உறுதிப்படுத்தவும்{{ else }}Confirm in writing{{ end }}</h3><p>{{ if eq .Site.Language.Lang "ta" }}விலை, குறைந்தபட்ச ஆர்டர், அனுப்பும் தேதி மற்றும் போக்குவரத்து செலவை உறுதிப்படுத்தவும்.{{ else }}Confirm exact quote, MOQ, dispatch date and transport terms.{{ end }}</p></li>
-      <li><span>03</span><h3>{{ if eq .Site.Language.Lang "ta" }}முன்பணம் செலுத்துங்கள்{{ else }}Pay in advance{{ end }}</h3><p>{{ if eq .Site.Language.Lang "ta" }}மொத்த ஆர்டர்களுக்கு முன்பணம் தேவை; கடன் இல்லை.{{ else }}Wholesale orders require advance payment; no credit.{{ end }}</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="home-terms page-shell" aria-labelledby="home-terms-title">
-  <div>
-    <p class="eyebrow">{{ if eq .Site.Language.Lang "ta" }}தெளிவான விற்பனை விதிகள்{{ else }}TERMS IN PLAIN WORDS{{ end }}</p>
-    <h2 id="home-terms-title">{{ if eq .Site.Language.Lang "ta" }}பணம் செலுத்தும் முன் தெரிந்துகொள்ள வேண்டியவை{{ else }}Know the terms before paying{{ end }}</h2>
-    <p>{{ if eq .Site.Language.Lang "ta" }}விலை அன்றைய பித்தளை விலை மற்றும் எண்ணிக்கையைப் பொறுத்தது. குறைந்தபட்ச ஆர்டர், அனுப்பும் தேதி, போக்குவரத்து, எடை வேறுபாடு, திரும்பப்பெறுதல் மற்றும் சேத நிபந்தனைகளை எழுத்தில் உறுதிப்படுத்தவும்.{{ else }}Rate follows today's brass rate and your quantity. Message us for a straight number. Confirm MOQ, dispatch time, transport responsibility, weight variation, returns and damage terms in writing before payment.{{ end }}</p>
-  </div>
-  <a class="text-link terms-details-link" href="{{ "terms/" | relLangURL }}">{{ if eq .Site.Language.Lang "ta" }}முழு விதிமுறைகளைப் படிக்க{{ else }}Read all terms{{ end }} <span aria-hidden="true">→</span></a>
-</section>
+<form class="search" id="search" role="search" autocomplete="off">
+<input id="q" type="search" placeholder="What do you need? Name or code" aria-label="Search">
+<button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+</form>
+<ul id="results" class="results" hidden></ul>
+<div class="all home-all"><details><summary>Everything we sell</summary>{{ partial "products-tree.html" . }}</details></div>
+<p class="promise">Real weights. Honest prices. Straight answers.</p>
+<div class="ws"><b>Wholesale is what we do.</b> Need just a few and cannot find them anywhere else? <a href="https://wa.me/{{ site.Params.whatsapp }}?text={{ "Hello, I could not find this anywhere. Can you help?" | urlquery }}">Message us</a>. We will do our best to help.</div>
+<ul class="grid">
+{{ range (site.GetPage "/products").Sections.ByWeight }}{{ range .Sections.ByWeight }}
+<li>{{ partial "card.html" (dict "page" . "label" (partial "label.html" .)) }}</li>
+{{ end }}{{ end }}
+</ul>
+{{ with site.GetPage "/guides" }}
+<h2 class="hh">Know before you buy</h2>
+<div class="tiles">
+{{ range $i, $s := .Sections.ByWeight }}{{ if gt (partial "count.html" $s) 0 }}<a class="tile{{ if eq $i 0 }} first{{ end }}" href="{{ $s.RelPermalink }}"><b>{{ $s.Title }}</b><span>{{ $s.Params.tagline }}</span></a>{{ end }}{{ end }}
+{{ with site.GetPage "/made" }}{{ if gt (partial "count.html" .) 0 }}<a class="tile" href="{{ .RelPermalink }}"><b>{{ .Title }}</b><span>{{ .Params.tagline }}</span></a>{{ end }}{{ end }}
+</div>
+{{ end }}
 {{ end }}

@@ -1,0 +1,8 @@
+<nav id="drawer" aria-label="Menu">
+<a href="/">Home</a>
+<div class="all"><details><summary>Everything we sell</summary>{{ partial "products-tree.html" . }}</details></div>
+{{ with site.GetPage "/guides" }}{{ if gt (partial "count.html" .) 0 }}<div class="all"><details><summary>Know before you buy</summary>{{ partial "tree-node.html" (dict "page" . "depth" 0 "max" 3) }}</details></div>{{ end }}{{ end }}
+{{ with site.GetPage "/made" }}{{ if gt (partial "count.html" .) 0 }}<div class="all"><details><summary>How it&#8217;s made</summary>{{ partial "tree-node.html" (dict "page" . "depth" 0 "max" 3) }}</details></div>{{ end }}{{ end }}
+<a href="/quick-order/">Quick order</a>
+{{ with site.GetPage "/about" }}{{ if gt (partial "count.html" .) 0 }}<div class="all"><details><summary>Know who you buy from</summary>{{ partial "tree-node.html" (dict "page" . "depth" 0 "max" 1) }}</details></div>{{ end }}{{ end }}
+</nav>

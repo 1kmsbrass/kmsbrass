@@ -1,0 +1,7 @@
+<ul>
+{{ range (site.GetPage "/products").Sections.ByWeight }}
+<li><details><summary>{{ partial "label.html" . }}</summary><ul>
+{{ range .Sections.ByWeight }}<li><a href="{{ .RelPermalink }}">{{ partial "label.html" . }}</a></li>{{ end }}
+</ul></details></li>
+{{ end }}
+</ul>

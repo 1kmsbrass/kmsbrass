@@ -1,0 +1,19 @@
+---
+title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+draft: true
+code: "XX-000"
+metal: "brass"
+sister: ""          # path of the brass/copper twin, e.g. /products/pooja-items/kodams/ck-014
+made: ""            # e.g. by-product/how-a-kodam-is-made
+uses: [temple, home, gifting]
+rituals: []
+video: ""           # YouTube ID, leave empty for none
+sizes:
+  - {size: "1 litre", weight: "[WEIGHT]", price: ""}
+slabs:
+  - {min: 10, note: "[PRICE]"}
+faqs:
+  - {q: "[QUESTION]", a: "[ANSWER]"}
+---
+
+[Two or three plain sentences about this design.]

@@ -1,0 +1,1 @@
+{{- $show := partial "show-planned.html" . -}}{{- $n := 0 -}}{{- range .RegularPagesRecursive -}}{{- if or $show (not .Params.planned) -}}{{- $n = add $n 1 -}}{{- end -}}{{- end -}}{{- return $n -}}

@@ -1,0 +1,27 @@
+{{ define "main" }}
+<div class="wrap">
+{{ partial "breadcrumb.html" . }}
+<h1>{{ partial "label.html" . }}</h1>
+{{ with .Params.intro }}<p class="sub">{{ . }}</p>{{ end }}
+{{ .Content }}
+{{ if .Sections }}
+<ul class="grid">{{ range .Sections.ByWeight }}<li>{{ partial "card.html" (dict "page" . "label" (partial "label.html" .)) }}</li>{{ end }}</ul>
+{{ end }}
+{{ $items := .RegularPages }}
+{{ if $items }}
+<form id="filters" aria-label="Filters">
+<label>Metal<select data-f="metal"><option value="">All</option><option>brass</option><option>copper</option></select></label>
+<label>Use<select data-f="uses"><option value="">All</option><option>temple</option><option>home</option><option>gifting</option></select></label>
+<label>Size<input data-f="sizes" placeholder="e.g. 1 litre"></label>
+</form>
+<ul class="grid" id="items">
+{{ range $items }}
+{{ $sz := slice }}{{ range .Params.sizes }}{{ $sz = $sz | append (lower .size) }}{{ end }}
+<li data-metal="{{ .Params.metal }}" data-uses="{{ delimit .Params.uses " " }}" data-sizes="{{ delimit $sz " | " }}">
+{{ partial "card.html" (dict "page" . "label" (printf "%s · %s" .Params.code .Title)) }}
+</li>
+{{ end }}
+</ul>
+{{ end }}
+</div>
+{{ end }}

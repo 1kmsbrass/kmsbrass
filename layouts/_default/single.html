@@ -1,25 +1,17 @@
 {{ define "main" }}
-{{ if .Params.floatingIndex }}
-<div class="article-with-index" data-pagefind-body>
-  <aside class="floating-index" aria-label="{{ if eq .Site.Language.Lang "ta" }}கட்டுரை உள்ளடக்க அட்டவணை{{ else if eq .Site.Language.Lang "hi" }}लेख की विषय-सूची{{ else }}Article contents{{ end }}">
-    <strong>{{ if eq .Site.Language.Lang "ta" }}இந்தப் பக்கத்தில்{{ else if eq .Site.Language.Lang "hi" }}इस लेख में{{ else }}On this page{{ end }}</strong>
-    {{ .TableOfContents }}
-  </aside>
-  <article class="prose article-copy">
-    <p class="eyebrow">{{ .Section | humanize }}</p>
-    <h1>{{ .Title }}</h1>
-    {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
-    {{ .Content }}
-    <p class="article-byline">By Santhosh for KMS 🙂</p>
-  </article>
-</div>
-{{ else }}
-<article class="page-shell prose" data-pagefind-body>
-  <p class="eyebrow">{{ .Section | humanize }}</p>
-  <h1>{{ .Title }}</h1>
-  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
-  {{ .Content }}
-  <p class="article-byline">By Santhosh for KMS 🙂</p>
-</article>
+<div class="wrap narrowpage">
+{{ partial "breadcrumb.html" . }}
+<h1{{ if eq .Params.accent "red" }} style="color:#b00020"{{ end }}>{{ partial "label.html" . }}</h1>
+{{ with .Params.intro }}<p class="sub">{{ . }}</p>{{ end }}
+{{ if .Params.planned }}<div class="ws"><b>We are still writing this page.</b> If you need this now, <a href="https://wa.me/{{ site.Params.whatsapp }}">message us</a> and we will answer you directly.</div>{{ else }}
+{{ with .Params.quick }}<div class="ws"><b>Quick answer.</b> {{ . }}</div>{{ end }}
+{{ .Content }}
+{{ with .Params.products }}
+<h2>Items mentioned</h2>
+<ul class="grid">{{ range . }}{{ with site.GetPage (printf "/products/%s" .) }}<li>{{ partial "card.html" (dict "page" . "label" (printf "%s · %s" .Params.code .Title)) }}</li>{{ end }}{{ end }}</ul>
 {{ end }}
+{{ with .Params.made }}{{ with site.GetPage (printf "/made/%s" .) }}<p><a class="btn ghost" href="{{ .RelPermalink }}">See how it is made</a></p>{{ end }}{{ end }}
+{{ end }}
+{{ if and (eq .Section "guides") (not .Params.planned) }}<div class="ws">Not sure what you need? <a href="https://wa.me/{{ site.Params.whatsapp }}">Message us</a> and we will work it out with you.</div>{{ end }}
+</div>
 {{ end }}

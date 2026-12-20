@@ -1,23 +1,21 @@
 <!doctype html>
-<html lang="{{ .Site.Language.LanguageCode }}">
-  {{ partial "head.html" . }}
-  <body {{ if ne .Params.quality "complete" }}data-pagefind-ignore{{ end }}>
-    <a class="skip-link" href="#main-content">{{ if eq .Site.Language.Lang "ta" }}முக்கிய உள்ளடக்கத்திற்குச் செல்லவும்{{ else }}Skip to main content{{ end }}</a>
-    {{ partial "header.html" . }}
-    <main id="main-content" class="site-main" {{ if ne .Params.quality "complete" }}data-pagefind-ignore{{ else }}data-pagefind-body{{ end }}>
-      {{ block "main" . }}
-        <article class="prose page-shell">
-          <h1>{{ .Title }}</h1>
-          {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
-          {{ .Content }}
-        </article>
-      {{ end }}
-      {{ partial "page-meta.html" . }}
-    </main>
-    {{ partial "footer.html" . }}
-    {{ partial "sticky-contact-bar.html" . }}
-    {{ $siteJS := resources.Get "js/site.js" | minify | fingerprint }}
-    <script src="{{ $siteJS.RelPermalink }}" integrity="{{ $siteJS.Data.Integrity }}" crossorigin="anonymous" defer></script>
-    {{ block "pageScripts" . }}{{ end }}
-  </body>
+<html lang="{{ site.LanguageCode | default "en" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }} | {{ site.Params.tagline }}{{ else }}{{ with .Params.seo_title }}{{ . }}{{ else }}{{ .Title }}{{ end }} | {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Params.intro }}{{ . }}{{ else }}{{ site.Params.tagline }}{{ end }}{{ end }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}
+<link rel="stylesheet" href="/css/main.css">
+{{ block "head" . }}{{ end }}
+</head>
+<body data-wa="{{ site.Params.whatsapp }}">
+{{ partial "header.html" . }}
+<div id="scrim"></div>
+{{ partial "drawer.html" . }}
+<main>{{ block "main" . }}{{ end }}</main>
+{{ partial "footer.html" . }}
+<script src="/js/main.js" defer></script>
+</body>
 </html>
