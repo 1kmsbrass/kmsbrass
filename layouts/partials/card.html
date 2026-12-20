@@ -3,7 +3,7 @@
 <a href="{{ partial "href.html" $p }}">
 <div class="ph">
 {{ with $p.Resources.GetMatch "photo*" }}<img src="{{ .RelPermalink }}" alt="{{ $p.Title }}" width="400" height="400" loading="lazy">
-{{ else }}{{ with $p.Params.image }}<img src="{{ . }}" alt="" width="400" height="400" loading="lazy">{{ if strings.HasSuffix . ".svg" }}<span class="il">Illustration</span>{{ end }}
+{{ else }}{{ with $p.Params.image }}<img src="{{ . }}" alt="" width="400" height="400" loading="lazy">
 {{ else }}<span class="noimg" aria-hidden="true">{{ substr $p.Title 0 1 }}</span>{{ end }}{{ end }}
 </div>
 <span class="lbl">{{ .label }}</span>
