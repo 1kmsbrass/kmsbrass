@@ -7,6 +7,10 @@
 <div class="all home-all"><details><summary>Everything we sell</summary>{{ partial "products-tree.html" . }}</details></div>
 <p class="promise">Real weights. Honest prices. Straight answers.</p>
 <div class="ws"><b>Wholesale is what we do.</b> Need just a few and cannot find them anywhere else? <a href="https://wa.me/{{ site.Params.whatsapp }}?text={{ "Hello, I could not find this anywhere. Can you help?" | urlquery }}">Message us</a>. We will do our best to help.</div>
+<section>
+<h2 class="hh">Brass items for temples and kumbabishegam</h2>
+<p>Kumbakonam Metal Stores (KMS) supplies wholesale brass pooja items for temples, kumbabishegam (kumbabishekam) ceremonies and other bulk requirements. Temple committees, shops and organisers can contact us to enquire about brass items and availability.</p>
+</section>
 <ul class="grid">
 {{ range (site.GetPage "/products").Sections.ByWeight }}{{ range .Sections.ByWeight }}
 <li>{{ partial "card.html" (dict "page" . "label" (partial "label.html" .)) }}</li>
