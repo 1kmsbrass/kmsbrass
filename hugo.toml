@@ -31,27 +31,27 @@ disableKinds = ["RSS"]
   [languages.ta]
     languageName = "தமிழ்"
     languageCode = "ta-IN"
-    contentDir = "content/ta"
+    contentDir = "content-ta"
     weight = 2
   [languages.te]
     languageName = "తెలుగు"
     languageCode = "te-IN"
-    contentDir = "content/te"
+    contentDir = "content-te"
     weight = 3
   [languages.ml]
     languageName = "മലയാളം"
     languageCode = "ml-IN"
-    contentDir = "content/ml"
+    contentDir = "content-ml"
     weight = 4
   [languages.kn]
     languageName = "ಕನ್ನಡ"
     languageCode = "kn-IN"
-    contentDir = "content/kn"
+    contentDir = "content-kn"
     weight = 5
   [languages.hi]
     languageName = "हिन्दी"
     languageCode = "hi-IN"
-    contentDir = "content/hi"
+    contentDir = "content-hi"
     weight = 6
 
 [privacy.youtube]
