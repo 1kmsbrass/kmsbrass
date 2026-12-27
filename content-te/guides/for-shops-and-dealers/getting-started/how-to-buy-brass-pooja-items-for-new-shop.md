@@ -7,7 +7,6 @@ lastmod: 2026-12-27
 translationKey: "buy-brass-pooja-items-for-new-shop"
 tags: ["ఇత్తడి పూజా వస్తువులు", "పూజా సామగ్రి షాప్", "హోల్‌సేల్ ఇత్తడి", "ఇత్తడి నాణ్యత"]
 keywords: ["ఇత్తడి పూజా వస్తువులు హోల్‌సేల్", "పూజా సామగ్రి షాప్ ఎలా ప్రారంభించాలి", "పూజా షాప్ కోసం ఇత్తడి వస్తువులు", "ఇత్తడి వస్తువుల నాణ్యత"]
-products: ["pooja-items/lamps", "pooja-items/bells", "pooja-items/panchapatra", "pooja-items/aarti-sets", "pooja-items/thali", "pooja-items/kalasam", "pooja-items/kodams"]
 ---
 # కొత్త పూజా సామగ్రి దుకాణం కోసం ఇత్తడి పూజా వస్తువులను ఎలా కొనాలి?
 
