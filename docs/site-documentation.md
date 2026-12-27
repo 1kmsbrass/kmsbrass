@@ -326,6 +326,38 @@ The repository is private, but the website it builds is public. Everything in `c
 - Do not put customer details, price agreements or private notes in `content/` or `static/`.
 - Keep this documentation in `docs/`, never inside `content/` or `static/`.
 
+## Page TODO and REVIEW tracking
+
+Every page can carry its own private work list in its front matter. These fields are metadata only: the public page template does not display them.
+
+```yaml
+todo:
+  - "Add the actual weights for each size"
+  - "Add verified names in Tamil and Telugu"
+review:
+  - "Check the dimensions against the current stock"
+  - "Verify the cleaning instructions"
+```
+
+- **TODO** means something still needs to be added or completed.
+- **REVIEW** means existing information needs to be checked or corrected.
+- Use an empty list (`todo: []` or `review: []`) when there is nothing pending.
+- When an item is finished, remove it from that page's front matter. The page is the single source of truth.
+
+**See all pending work:** from the repository root, run:
+
+```sh
+python3 tools/page-todos.py
+```
+
+This scans all language content folders and prints a grouped report with links to each page's source. To save a Markdown report inside the private repository:
+
+```sh
+python3 tools/page-todos.py --output docs/page-todos.md
+```
+
+The report is generated, not maintained by hand. Regenerate it whenever you want an updated overview. It stays in `docs/` and is not published by Hugo. Do not put private tasks in page body text.
+
 ## 16. Known gaps and ideas for later
 
 - Copper versions of the 15 drawings (brass and copper from one drawing, colour changed).
