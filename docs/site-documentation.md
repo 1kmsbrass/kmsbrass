@@ -93,12 +93,7 @@ sister: "/products/pooja-items/kodams/ck-014"   # the brass/copper twin, optiona
 made: "by-product/how-a-kodam-is-made"          # link to How it's made, optional
 uses: [temple, home, gifting]
 rituals: ["Kumbabishekam"]
-also_known_as:
-  - {code: "ta", language: "Tamil", native: "பஞ்சபாத்திரம்", roman: "Panchapathiram", other_names: []}
-  - {code: "te", language: "Telugu", native: "పంచపాత్ర", roman: "Panchapatra", other_names: []}
-  - {code: "ml", language: "Malayalam", native: "പഞ്ചപാത്രം", roman: "Panchapathram", other_names: []}
-  - {code: "kn", language: "Kannada", native: "ಪಂಚಪಾತ್ರೆ", roman: "Panchapatre", other_names: []}
-  - {code: "hi", language: "Hindi", native: "पंचपात्र", roman: "Panchapatra", other_names: []}
+also_known_as: []                    # add verified names for this product
 video: ""                           # YouTube ID, optional
 sizes:
   - {size: "1 litre", weight: "[ACTUAL WEIGHT]", price: ""}   # empty price shows "Ask today's price"
