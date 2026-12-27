@@ -7,7 +7,6 @@ lastmod: 2026-12-27
 translationKey: "buy-brass-pooja-items-for-new-shop"
 tags: ["ಹಿತ್ತಾಳೆ ಪೂಜಾ ವಸ್ತುಗಳು", "ಪೂಜಾ ಸಾಮಗ್ರಿ ಅಂಗಡಿ", "ಸಗಟು ಹಿತ್ತಾಳೆ", "ಹಿತ್ತಾಳೆ ಗುಣಮಟ್ಟ"]
 keywords: ["ಹಿತ್ತಾಳೆ ಪೂಜಾ ವಸ್ತುಗಳು ಸಗಟು", "ಪೂಜಾ ಸಾಮಗ್ರಿ ಅಂಗಡಿ ಆರಂಭಿಸುವುದು", "ಪೂಜಾ ಅಂಗಡಿಗೆ ಹಿತ್ತಾಳೆ ವಸ್ತುಗಳು", "ಹಿತ್ತಾಳೆ ವಸ್ತುಗಳ ಗುಣಮಟ್ಟ"]
-products: ["pooja-items/lamps", "pooja-items/bells", "pooja-items/panchapatra", "pooja-items/aarti-sets", "pooja-items/thali", "pooja-items/kalasam", "pooja-items/kodams"]
 ---
 # ಹೊಸ ಪೂಜಾ ಸಾಮಗ್ರಿ ಅಂಗಡಿಗೆ ಹಿತ್ತಾಳೆ ಪೂಜಾ ವಸ್ತುಗಳನ್ನು ಹೇಗೆ ಖರೀದಿಸಬೇಕು?
 
