@@ -7,7 +7,6 @@ lastmod: 2026-12-27
 translationKey: "buy-brass-pooja-items-for-new-shop"
 tags: ["பித்தளை பூஜைப் பொருட்கள்", "பூஜை கடை", "மொத்த விற்பனை", "பித்தளை தரம்"]
 keywords: ["பித்தளை பூஜைப் பொருட்கள் மொத்த விற்பனை", "பூஜை சாமான் கடை தொடங்குவது", "பூஜை கடைக்கு பித்தளைப் பொருட்கள்", "பித்தளை பொருட்கள் தரம்"]
-products: ["pooja-items/lamps", "pooja-items/bells", "pooja-items/panchapatra", "pooja-items/aarti-sets", "pooja-items/thali", "pooja-items/kalasam", "pooja-items/kodams"]
 ---
 # புதிய பூஜை சாமான்கள் கடைக்கு பித்தளைப் பொருட்களை எப்படித் தேர்வு செய்து வாங்குவது?
 
