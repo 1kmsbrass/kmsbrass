@@ -7,7 +7,6 @@ lastmod: 2026-12-27
 translationKey: "buy-brass-pooja-items-for-new-shop"
 tags: ["पीतल के पूजा सामान", "पूजा सामग्री दुकान", "पीतल थोक", "पीतल की गुणवत्ता"]
 keywords: ["पीतल पूजा सामान थोक", "पूजा सामग्री दुकान कैसे शुरू करें", "पूजा दुकान के लिए पीतल के सामान", "पीतल के सामान की गुणवत्ता"]
-products: ["pooja-items/lamps", "pooja-items/bells", "pooja-items/panchapatra", "pooja-items/aarti-sets", "pooja-items/thali", "pooja-items/kalasam", "pooja-items/kodams"]
 ---
 # नई पूजा सामग्री की दुकान के लिए पीतल के पूजा सामान कैसे खरीदें?
 
