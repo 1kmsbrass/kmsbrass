@@ -7,7 +7,6 @@ lastmod: 2026-12-27
 translationKey: "buy-brass-pooja-items-for-new-shop"
 tags: ["പിച്ചള പൂജാ സാധനങ്ങൾ", "പൂജാ സാമഗ്രി കട", "മൊത്തവ്യാപാരം", "പിച്ചള ഗുണനിലവാരം"]
 keywords: ["പിച്ചള പൂജാ സാധനങ്ങൾ മൊത്തവില", "പൂജാ സാമഗ്രി കട തുടങ്ങുക", "പൂജാ കടയ്ക്കുള്ള പിച്ചള സാധനങ്ങൾ", "പിച്ചള സാധനങ്ങളുടെ ഗുണനിലവാരം"]
-products: ["pooja-items/lamps", "pooja-items/bells", "pooja-items/panchapatra", "pooja-items/aarti-sets", "pooja-items/thali", "pooja-items/kalasam", "pooja-items/kodams"]
 ---
 # പുതിയ പൂജാ സാമഗ്രി കടയ്ക്കായി പിച്ചള പൂജാ സാധനങ്ങൾ എങ്ങനെ വാങ്ങാം?
 
