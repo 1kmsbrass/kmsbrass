@@ -42,6 +42,26 @@
 
 {{ with .Params.faqs }}<h2>Questions buyers ask us</h2>{{ range . }}<details class="faq"><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}{{ end }}
 
+{{ with .Params.also_known_as }}
+<h2>Also known as</h2>
+<p class="sub">Names buyers use in different Indian languages.</p>
+<div class="name-table-wrap">
+<table class="name-table">
+<thead><tr><th>Language</th><th>Native name</th><th>Typed in English letters</th><th>Other names</th></tr></thead>
+<tbody>
+{{ range . }}
+<tr>
+<td>{{ .language }}</td>
+<td lang="{{ .code }}">{{ .native }}</td>
+<td>{{ .roman }}</td>
+<td>{{ with .other_names }}{{ delimit . ", " }}{{ end }}</td>
+</tr>
+{{ end }}
+</tbody>
+</table>
+</div>
+{{ end }}
+
 {{ $others := where .CurrentSection.RegularPages "Permalink" "ne" .Permalink }}
 {{ with first 6 $others }}<h2>More like this</h2>
 <ul class="grid">{{ range . }}<li>{{ partial "card.html" (dict "page" . "label" (printf "%s · %s" .Params.code .Title)) }}</li>{{ end }}</ul>{{ end }}
