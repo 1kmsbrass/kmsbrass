@@ -8,6 +8,8 @@ made: ""            # e.g. by-product/how-a-kodam-is-made
 uses: [temple, home, gifting]
 rituals: []
 also_known_as: []     # add one entry per language: code, language, native, roman, optional other_names
+todo: []              # unfinished additions for this product
+review: []            # details to verify or correct
 tags: []             # shared topics connect this product to articles and other products
 video: ""           # YouTube ID, leave empty for none
 sizes:
