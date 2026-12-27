@@ -54,3 +54,13 @@ footer{border-top:1px solid var(--line);padding:20px 16px;color:var(--mute);font
 .tag-directory li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 4px;border-bottom:1px solid var(--line)}
 .tag-directory a{color:var(--m);font-weight:650}
 .tag-directory span{color:var(--mute);font-size:13px;white-space:nowrap}
+
+
+/* Make content links and topic tags unmistakably interactive. */
+.narrowpage a:not(.btn):not(.tag){color:var(--m);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.tag-list .tag{display:inline-flex;align-items:center;min-height:36px;padding:7px 12px;border:1px solid #a8231a;border-radius:7px;background:#fbe96b;color:#7c1b13;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 1px 0 #a8231a}
+.tag-list .tag::before{content:"↗";font-size:12px;margin-right:6px}
+.tag-list .tag:hover,.tag-list .tag:focus-visible{background:#a8231a;color:#fff;text-decoration:underline;outline:2px solid #fbe96b;outline-offset:2px}
+.tag-directory a{text-decoration:underline;text-underline-offset:3px}
+.tag-kind{display:block;text-align:center;margin-top:3px;font-size:12px;color:var(--mute)}
+.grid a:hover .lbl,.grid a:focus-visible .lbl{text-decoration:underline;color:var(--m)}
