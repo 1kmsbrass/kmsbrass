@@ -3,6 +3,12 @@
 {{ partial "breadcrumb.html" . }}
 <h1{{ if eq .Params.accent "red" }} style="color:#b00020"{{ end }}>{{ partial "label.html" . }}</h1>
 {{ with .Params.intro }}<p class="sub">{{ . }}</p>{{ end }}
+{{ if .IsTranslated }}
+<nav aria-label="Read this article in another language" style="display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0 1.25rem;padding:.7rem 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd">
+  <span style="font-weight:600">Read in:</span>
+  {{ range .AllTranslations }}<a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}">{{ .Language.LanguageName }}</a>{{ end }}
+</nav>
+{{ end }}
 {{ if .Params.planned }}<div class="ws"><b>We are still writing this page.</b> If you need this now, <a href="https://wa.me/{{ site.Params.whatsapp }}">message us</a> and we will answer you directly.</div>{{ else }}
 {{ with .Params.quick }}<div class="ws"><b>Quick answer.</b> {{ . }}</div>{{ end }}
 {{ .Content }}
