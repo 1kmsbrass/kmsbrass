@@ -1,31 +1,34 @@
 {{ define "main" }}
 <div class="wrap">
   {{ partial "breadcrumb.html" . }}
-  <h1>#{{ .Title }}</h1>
-  <p class="sub">Articles and products connected with {{ .Title | lower }}.</p>
+  <h1>#{{ .Data.Term | humanize }}</h1>
+  <p class="sub">Articles and products connected with this topic.</p>
 
-  {{ $products := where .Pages "Section" "products" }}
-  {{ $articles := where .Pages "Section" "ne" "products" }}
-
-  {{ with $articles }}
-    <h2>Articles and guides</h2>
+  {{ $pages := .Pages.ByTitle }}
+  {{ if $pages }}
+    <h2>Related articles and products</h2>
     <ul class="grid">
-      {{ range .ByTitle }}
-        <li>{{ partial "card.html" (dict "page" . "label" .Title) }}</li>
+      {{ range $pages }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            <div class="ph">
+              {{ with .Resources.GetMatch "photo*" }}
+                <img src="{{ .RelPermalink }}" alt="{{ $.Title }}" width="400" height="400" loading="lazy">
+              {{ else }}
+                {{ with .Params.image }}
+                  <img src="{{ . }}" alt="" width="400" height="400" loading="lazy">
+                {{ else }}
+                  <span class="noimg" aria-hidden="true">{{ substr .Title 0 1 }}</span>
+                {{ end }}
+              {{ end }}
+            </div>
+            <span class="lbl">{{ .Title }}</span>
+            <span class="tag-kind">{{ if eq .Section "products" }}Product{{ else }}Article / guide{{ end }}</span>
+          </a>
+        </li>
       {{ end }}
     </ul>
-  {{ end }}
-
-  {{ with $products }}
-    <h2>Products</h2>
-    <ul class="grid">
-      {{ range .ByTitle }}
-        <li>{{ partial "card.html" (dict "page" . "label" (printf "%s · %s" .Params.code .Title)) }}</li>
-      {{ end }}
-    </ul>
-  {{ end }}
-
-  {{ if not .Pages }}
+  {{ else }}
     <p>No published articles or products have this tag yet.</p>
   {{ end }}
 </div>
