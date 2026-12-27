@@ -5,6 +5,7 @@ code: "BB-007"
 metal: "brass"
 uses: ["temple", "home", "gifting"]
 rituals: ["Kumbabishekam"]
+tags: [brass-bells, pooja-items, temple-items]
 video: ""
 sizes: [{"size": "4 inch", "weight": "[WEIGHT]", "price": ""}, {"size": "6 inch", "weight": "[WEIGHT]", "price": ""}]
 slabs: [{"min": 10, "note": "[PRICE]"}, {"min": 50, "note": "[PRICE]"}, {"min": 100, "note": "[PRICE]"}]

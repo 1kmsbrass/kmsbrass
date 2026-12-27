@@ -4,6 +4,7 @@ weight: 2
 description: "Choosing a kuthu vilakku for the bride's wedding entrance? Check its height, weight, balance, finish and ease of carrying before you buy."
 quick: "For a wedding entrance, choose a kuthu vilakku that the bride can hold and carry comfortably. Check the actual height, weight and balance—not just how it looks in a photograph."
 products: []
+tags: [wedding, kuthu-vilakku, brass-lamps]
 title_ta: "திருமணத்திற்கு குத்துவிளக்கு"
 ---
 

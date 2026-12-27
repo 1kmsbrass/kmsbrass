@@ -7,6 +7,7 @@ sister: ""          # path of the brass/copper twin, e.g. /products/pooja-items/
 made: ""            # e.g. by-product/how-a-kodam-is-made
 uses: [temple, home, gifting]
 rituals: []
+tags: []             # shared topics connect this product to articles and other products
 video: ""           # YouTube ID, leave empty for none
 sizes:
   - {size: "1 litre", weight: "[WEIGHT]", price: ""}

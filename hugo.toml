@@ -2,7 +2,10 @@ baseURL = "https://kmsbrass.in/"
 languageCode = "en"
 title = "KMS Brass"
 enableRobotsTXT = true
-disableKinds = ["taxonomy", "term", "RSS"]
+disableKinds = ["RSS"]
+
+[taxonomies]
+  tag = "tags"
 
 [params]
   tagline = "Wholesale brass pooja items and cookware, delivered across India"

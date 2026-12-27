@@ -6,6 +6,7 @@
 {{ if .Params.planned }}<div class="ws"><b>We are still writing this page.</b> If you need this now, <a href="https://wa.me/{{ site.Params.whatsapp }}">message us</a> and we will answer you directly.</div>{{ else }}
 {{ with .Params.quick }}<div class="ws"><b>Quick answer.</b> {{ . }}</div>{{ end }}
 {{ .Content }}
+{{ partial "tags.html" . }}
 {{ with .Params.products }}
 <h2>Items mentioned</h2>
 <ul class="grid">{{ range . }}{{ with site.GetPage (printf "/products/%s" .) }}<li>{{ partial "card.html" (dict "page" . "label" (printf "%s · %s" .Params.code .Title)) }}</li>{{ end }}{{ end }}</ul>

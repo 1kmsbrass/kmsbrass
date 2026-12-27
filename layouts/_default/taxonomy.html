@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="wrap narrowpage">
+  {{ partial "breadcrumb.html" . }}
+  <h1>Explore topics</h1>
+  <p class="sub">Browse articles and products by subject.</p>
+  <ul class="tag-directory">
+    {{ range .Data.Terms.Alphabetical }}
+      <li><a href="{{ .Page.RelPermalink }}">#{{ .Page.Title }}</a><span>{{ .Count }} item{{ if ne .Count 1 }}s{{ end }}</span></li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}
