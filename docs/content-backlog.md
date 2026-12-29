@@ -2,7 +2,7 @@
 
 Private planning notes. Keep this file in `docs/`, outside `content/` and `static/`, so it is not published by Hugo.
 
-## TODO: Sombu for abhishekam preparation
+## TODO #1: Sombu for abhishekam preparation
 
 **Status:** Not started
 
