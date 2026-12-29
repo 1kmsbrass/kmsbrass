@@ -27,6 +27,32 @@ Primary audiences include:
 
 Do not write every page as if all these audiences are the same. Make the intended reader clear from the subject and wording.
 
+### Audience groups
+
+Choose the closest group based on the reader's role and the decision they need to make:
+
+1. **Retailer / shopkeeper / dealer** — buys stock for resale. Focus on assortment, sizes, customer demand, stock selection, product differences and repeat sales.
+2. **Poojari / priest / ritual practitioner** — uses or advises on items in worship and ceremonies. Focus on practical suitability, handling, size and relevant ritual context. Verify ritual claims; do not present one regional practice as universal.
+3. **Household buyer** — anyone buying for personal or family use. Focus on choosing the right item, size, everyday use, care and storage. Do not assume the buyer is a housewife.
+4. **Temple / religious institution / committee** — responsible for institutional purchases. Focus on intended use, quantity, consistency, durability, specifications and procurement.
+5. **Wedding / ceremony / event organiser** — sources items for a specific function or custom. Focus on the occasion, required items, quantities and practical handling; check local custom.
+6. **Bulk / corporate / return-gift buyer** — buys multiple pieces for distribution or gifting. Focus on quantity, consistency, budget, packaging and lead time.
+7. **Specialist / collector / decor buyer** — seeks a particular design, material, finish or display/use purpose. Focus on distinguishing features, dimensions, finish and care.
+
+These are editorial groups, not rigid identities. A person may fit more than one; choose the group whose question the article is primarily answering. Add another group only when a distinct reader type is not covered here.
+
+### Required article brief
+
+Before drafting each article, record:
+
+- **Primary audience:** exactly one group from the list above.
+- **Secondary audience:** optional; only if genuinely relevant.
+- **Reader's question:** what this reader came to find out.
+- **Useful outcome:** what the reader should understand or be able to decide.
+- **KMS connection:** relevant product, sourcing or contact link, only where it naturally helps.
+
+The audience choice must shape the examples, terminology, depth, recommendations and call to action. Do not merely attach an audience label to a generic article.
+
 ## 3. Explain before you sell
 
 - Give useful information before asking the reader to contact KMS.
