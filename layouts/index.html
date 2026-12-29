@@ -23,4 +23,10 @@
 {{ with site.GetPage "/made" }}{{ if gt (partial "count.html" .) 0 }}<a class="tile" href="{{ .RelPermalink }}"><b>{{ .Title }}</b><span>{{ .Params.tagline }}</span></a>{{ end }}{{ end }}
 </div>
 {{ end }}
+{{ with site.GetPage "/pricing" }}{{ if gt (partial "count.html" .) 0 }}
+<h2 class="hh">Price guides</h2>
+<div class="tiles">
+<a class="tile first" href="{{ .RelPermalink }}"><b>Understand the price</b><span>Price ranges, what changes the cost, and how to compare quotations.</span></a>
+</div>
+{{ end }}{{ end }}
 {{ end }}
