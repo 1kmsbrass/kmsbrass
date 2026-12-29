@@ -5,6 +5,7 @@ code: "XX-000"
 metal: "brass"
 sister: ""          # path of the brass/copper twin, e.g. /products/pooja-items/kodams/ck-014
 made: ""            # e.g. by-product/how-a-kodam-is-made
+price_guide: ""     # optional path to the relevant pricing guide, e.g. /pricing/for-shops-and-dealers/kodams/brass-kodam-price-guide
 uses: [temple, home, gifting]
 rituals: []
 also_known_as: []     # add one entry per language: code, language, native, roman, optional other_names
