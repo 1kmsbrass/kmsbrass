@@ -125,7 +125,7 @@ image: "/illustrations/kodams.svg"   # picture on the card
 
 The home page grid shows every family. There are 16 now: eight under Pooja items and eight under Cookware.
 
-### Guide, how-it's-made and glossary pages
+### Guide, pricing, how-it's-made and glossary pages
 
 ```
 title: "How many kodams do you need?"
@@ -136,6 +136,18 @@ made: "by-product/how-a-kodam-is-made"             # shows "See how it is made"
 title_ta: ""                                       # Tamil name, optional
 intro: ""                                          # one line under the heading
 ```
+
+### Pricing guides
+
+Pricing guides live separately from product pages and general buying guides:
+
+`content/pricing/<audience>/<product-family>/<product-price-guide>.md`
+
+The primary audience is part of the folder path. Each pricing article must still state its primary audience in front matter. Use one audience per article; create a separate guide when another audience has materially different pricing questions.
+
+Use `archetypes/price-guide.md` for new pricing pages. Record the date checked and whether a range is retail or wholesale. Any numeric range must state its location/market, product specification, quantity basis, and whether GST, packing and freight are included. Do not describe an indicative range as a live KMS quote.
+
+The `/pricing/` section is linked as **Price guides** in the main menu and on the home page. Product pages and price guides should link to each other where useful.
 
 ### Group pages
 
@@ -178,9 +190,9 @@ Edit the `[params]` block:
 
 ## 7. How the pages are built
 
-**Menus and trees.** The side menu has: Home, Everything we sell (types and families), Know before you buy (the five audiences), How it's made, Quick order, Know who you buy from. Each tree is generated from folders, ordered by `weight`, and hides empty sections.
+**Menus and trees.** The side menu has: Home, Everything we sell (types and families), Know before you buy (audience-led guides), Price guides (audience-led price checks), How it's made, Quick order, Know who you buy from. Each tree is generated from folders, ordered by `weight`, and hides empty sections.
 
-**Home page.** Search, the "Everything we sell" dropdown, the promise line, the wholesale note, the 16 category cards, then tiles for the guide audiences and How it's made.
+**Home page.** Search, the "Everything we sell" dropdown, the promise line, the wholesale note, the 16 category cards, then tiles for the guide audiences, Price guides and How it's made.
 
 **Product page.** Photo, name and code, brass/copper twin link, sizes table with quantity boxes, "Get today's price on WhatsApp" (builds one message from the quantities), the wholesale note, video, "See how it is made", bulk price slabs, where it is used, temples supplied, delivery estimate by state, FAQs, and "More like this".
 
