@@ -10,7 +10,7 @@
 {{ range .Translations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
 {{ end }}
 {{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}
-{{ if and (eq .Section "guides") (not .IsHome) }}
+{{ if and (in (slice "guides" "pricing") .Section) (not .IsHome) (not .Params.planned) }}
 <script type="application/ld+json">
 {{ dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" .Description "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "inLanguage" .Language.Lang "mainEntityOfPage" .Permalink "author" (dict "@type" "Organization" "name" "KMS Brass") "publisher" (dict "@type" "Organization" "name" "KMS Brass" "url" site.BaseURL) | jsonify | safeJS }}
 </script>
