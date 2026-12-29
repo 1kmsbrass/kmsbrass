@@ -1,0 +1,146 @@
+# KMS Brass editorial style guide
+
+This is the working writing standard for KMS Brass website pages, articles, product descriptions and supporting media. Apply it by default unless a page has a clear reason to differ.
+
+## 1. Voice
+
+**Practical, informed, direct and human.**
+
+Write like someone who knows the products and the trade, and is willing to explain what they know plainly. Sound confident through useful detail, not through grand claims.
+
+- Use plain, natural English. Prefer short sentences and familiar words.
+- Be direct. Minimum words, maximum meaning.
+- Be candid. Say what is known, what is uncertain and what still needs checking.
+- Be warm without becoming chatty, sentimental or over-familiar.
+- Be confident without boasting.
+- Explain things as a knowledgeable seller would explain them to a customer or another shopkeeper.
+
+## 2. What the writing is for
+
+Help readers make a better-informed decision and help the right buyers understand what KMS can supply.
+
+Primary audiences include:
+- Brass and copper shop owners, retailers and dealers.
+- Wholesale and bulk buyers.
+- People buying items for their homes, pooja use, ceremonies or temples.
+- Committees and organisers sourcing items in quantity.
+
+Do not write every page as if all these audiences are the same. Make the intended reader clear from the subject and wording.
+
+## 3. Explain before you sell
+
+- Give useful information before asking the reader to contact KMS.
+- Explain what to look for, why it matters, and where products or variations differ.
+- Use actual dimensions, weight, capacity, material and construction details when verified.
+- Explain trade-offs and limitations. Do not pretend one size or design suits everyone.
+- Make recommendations only when the reason is clear.
+- Where product links are not ready, leave a clear editorial placeholder in the source/backlog; never invent a product or link.
+
+## 4. Avoid
+
+Do not use:
+- Generic marketing speech, corporate filler or exaggerated superlatives.
+- Empty claims such as “best quality”, “premium excellence”, “unmatched craftsmanship” or “number one” unless a specific, supportable fact makes the claim meaningful.
+- Fake urgency, pressure, fear or manipulative sales tactics.
+- Devotional, folk, cinematic or sentimental language to sell pooja products.
+- Religious emotion as a sales lever.
+- Keyword stuffing, repetitive calls to action or paragraphs that say the same thing twice.
+- Made-up product specifications, ritual instructions, historical claims, testimonials or sourcing claims.
+
+Avoid making the business sound bigger or more automated than it is. Personal access and responsibility are strengths; describe them plainly.
+
+## 5. Accuracy and trust
+
+- Never guess weights, dimensions, capacity, alloy composition, finish, origin, price or availability.
+- Separate verified facts from general guidance and personal experience.
+- If a detail depends on regional custom, ritual practice or community usage, verify it with a knowledgeable practitioner before presenting it as universal.
+- Do not imply that all brass behaves identically. Explain relevant care and usage differences accurately.
+- Be honest about maintenance. For example, brass can darken or tarnish when left uncleaned; do not hide this to make a sale.
+- Do not claim an AI-generated image or video is real product footage. Keep generated depictions faithful to actual products and label them appropriately where needed.
+
+## 6. Product pages
+
+A product page should help a buyer identify the item and understand the variation being offered.
+
+Include, when available and verified:
+- Common product name and alternate/local names.
+- Material and construction.
+- Size, dimensions, weight and capacity, as relevant.
+- Variations and the differences between them.
+- Intended use, with care not to overstate ritual suitability.
+- Practical care or handling notes.
+- Relevant related products and a clear way to contact KMS for wholesale/bulk enquiries.
+
+### Multilingual names
+
+For each product, provide its name in all six target languages:
+- Tamil
+- Telugu
+- Malayalam
+- Kannada
+- Hindi
+- English
+
+For each non-English name, show:
+1. The name in its native script.
+2. The same name written in English letters (Roman transliteration).
+
+Add common alternate names under an **Also called** or equivalent section. Do not force a literal translation if the local trade name is what buyers actually use. Check spelling and usage; names can vary by region.
+
+## 7. Articles and buying guides
+
+Articles should answer a real question, not exist only to attract search traffic.
+
+A useful structure, where appropriate:
+1. State the buying question or problem clearly.
+2. Explain the relevant product features or choices.
+3. Show what to check before buying.
+4. Explain common mistakes or trade-offs.
+5. Give a practical conclusion.
+6. Link to relevant KMS products when suitable products are available.
+
+Do not force this structure onto every article. Keep only sections that help the reader.
+
+For buying guides, explain the reason behind each recommendation. Avoid pretending there is one universal answer when needs, budgets, sizes or regional practices differ.
+
+## 8. SEO and discoverability
+
+- Use the words buyers naturally use, including trade terms such as “brass wholesale”, “copper Pongal Panai”, “wholesale price”, “brass shops” and “dealers” when relevant.
+- Put the main subject in the title and use clear descriptive headings.
+- Include alternate spellings and local names where they genuinely help readers find the item.
+- Write for people first. Search phrases should fit naturally into useful sentences.
+- Use descriptive, lowercase, hyphen-separated filenames for media.
+- Tags should describe the actual subject and connect genuinely related products and articles. Do not add tags just to chase traffic.
+
+## 9. Multilingual writing
+
+- Treat each language version as writing for a real reader, not as a word-for-word translation.
+- Preserve the facts, advice and tone across languages.
+- Use natural local product and trade terminology; retain familiar loanwords where those are what buyers use.
+- Keep measurements, specifications, prices and product identifiers consistent across versions.
+- Have culturally or ritually specific wording checked where accuracy matters.
+
+## 10. Calls to action and KMS identity
+
+- Keep calls to action simple: contact KMS for current details, availability or wholesale/bulk requirements.
+- Do not publish a price as current unless it has been checked and approved for publication.
+- Do not promise availability, delivery timing or custom sourcing unless confirmed.
+- Explain KMS strengths with evidence: product knowledge, knowledge of weights and dimensions, sourcing ability, direct phone access, taking responsibility and combining items from suppliers.
+- Do not turn those strengths into inflated slogans. Let the details do the work.
+
+For articles, use the established sign-off where appropriate:
+
+**By Santhosh for KMS 🙂**
+
+## 11. Final editorial check
+
+Before publishing, ask:
+- Does this sound like a knowledgeable person speaking plainly?
+- Does it help the intended reader make a decision?
+- Is every product or ritual claim supportable?
+- Have we removed filler, repetition and marketing exaggeration?
+- Are specifications and product links verified?
+- Are local names and translations accurate?
+- Is the call to action honest and proportionate?
+
+If a sentence adds no useful information, remove it.
