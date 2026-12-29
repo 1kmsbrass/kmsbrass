@@ -11,6 +11,7 @@
 <p class="sub">Code {{ .Params.code }} · {{ title .Params.metal }}{{ with .Params.sister }}{{ with site.GetPage . }} · <a href="{{ .RelPermalink }}" style="color:var(--m)">Also in {{ .Params.metal }}</a>{{ end }}{{ end }}</p>
 {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
 {{ partial "tags.html" . }}
+{{ with .Params.price_guide }}{{ with site.GetPage . }}<p class="ws"><b>Comparing prices?</b> <a href="{{ .RelPermalink }}">See what affects the price and how to compare quotations.</a></p>{{ end }}{{ end }}
 <table><thead><tr><th>Size</th><th>Actual weight</th><th>Price</th><th class="r">Qty</th></tr></thead>
 <tbody id="sizes">
 {{ range .Params.sizes }}<tr data-size="{{ .size }}"><td>{{ .size }}</td><td>{{ .weight }}</td><td>{{ with .price }}₹{{ . }}{{ else }}Ask today&#8217;s price{{ end }}</td><td class="r"><input type="number" min="0" inputmode="numeric" placeholder="Qty" aria-label="Quantity, {{ .size }}"></td></tr>{{ end }}
