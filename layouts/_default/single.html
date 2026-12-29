@@ -19,6 +19,6 @@
 {{ end }}
 {{ with .Params.made }}{{ with site.GetPage (printf "/made/%s" .) }}<p><a class="btn ghost" href="{{ .RelPermalink }}">See how it is made</a></p>{{ end }}{{ end }}
 {{ end }}
-{{ if and (eq .Section "guides") (not .Params.planned) }}<div class="ws">Not sure what you need? <a href="https://wa.me/{{ site.Params.whatsapp }}">Message us</a> and we will work it out with you.</div>{{ end }}
+{{ if and (in (slice "guides" "pricing") .Section) (not .Params.planned) }}<div class="ws">Need help checking a product or quotation? <a href="https://wa.me/{{ site.Params.whatsapp }}">Message KMS</a> with the product name, size, weight and quoted price.</div>{{ end }}
 </div>
 {{ end }}
