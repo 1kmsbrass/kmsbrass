@@ -131,6 +131,21 @@ Do not force this structure onto every article. Keep only sections that help the
 
 For buying guides, explain the reason behind each recommendation. Avoid pretending there is one universal answer when needs, budgets, sizes or regional practices differ.
 
+### Pricing and price-check guides
+
+Pricing guides are a distinct content type. A product page identifies what KMS sells; a pricing guide explains what influences the price and how a reader can assess a quotation.
+
+- Every pricing guide has one primary audience, following the one-article/one-audience rule.
+- Explain the reader's likely search intent: ballpark range, price drivers, comparison method and what information to ask the seller for.
+- Publish a numeric range only when supported by current, comparable evidence. State the date checked, market/location, retail or wholesale basis, quantity assumptions, product specification and whether tax, packing and freight are included.
+- Never present one supplier's quote, one sample or one local observation as the universal Indian market price.
+- Explain why two items with the same name can have different prices: actual weight, dimensions/capacity, material, construction, thickness distribution, finish, workmanship, design and order quantity.
+- Teach like-for-like comparison. Ask readers to compare dimensions, actual weight, material description, finish, invoice/tax, packing, freight and damage terms.
+- Help readers recognise missing details and suspicious inconsistencies, but do not call a seller dishonest or claim a buyer was cheated from price alone.
+- Clearly separate an indicative market range from a current KMS quote. Do not promise a price that has not been checked.
+- Add a visible last-checked date and review the guide when underlying rates or market conditions change.
+- Link to matching product pages for specifications and available designs. Product pages should link back to the relevant pricing guide.
+
 ## 8. SEO and discoverability
 
 - Use the words buyers naturally use, including trade terms such as “brass wholesale”, “copper Pongal Panai”, “wholesale price”, “brass shops” and “dealers” when relevant.
