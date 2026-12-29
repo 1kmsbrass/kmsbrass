@@ -91,6 +91,7 @@ code: "BK-014"
 metal: "brass"                      # brass or copper
 sister: "/products/pooja-items/kodams/ck-014"   # the brass/copper twin, optional
 made: "by-product/how-a-kodam-is-made"          # link to How it's made, optional
+price_guide: "/pricing/for-shops-and-dealers/kodams/brass-kodam-price-guide"  # optional link to a pricing guide
 uses: [temple, home, gifting]
 rituals: ["Kumbabishekam"]
 also_known_as: []                    # add verified names for this product
