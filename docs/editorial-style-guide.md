@@ -53,6 +53,8 @@ Before drafting each article, record:
 
 The audience choice must shape the examples, terminology, depth, recommendations and call to action. Do not merely attach an audience label to a generic article.
 
+**One article, one primary audience.** Do not try to please every audience in a single article. Even when two groups are interested in the same product, their questions and buying decisions may be different. Write a separate article when the audience's needs materially change; cross-link the articles where useful.
+
 ## 3. Explain before you sell
 
 - Give useful information before asking the reader to contact KMS.
